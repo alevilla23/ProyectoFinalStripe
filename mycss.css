@@ -1,0 +1,110 @@
+body {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #2240c5;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  z-index: 1100;
+  width: 95dvw;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #103f8b;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #111474;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+.cart {
+  position: fixed;
+  right: -320px;
+  top: 0;
+  width: 300px;
+  height: 100%;
+  background: #1a2661;
+  color: white;
+  padding: 20px;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.5);
+  overflow-y: auto;
+  transition: right 0.3s ease;
+  z-index: 1050;
+}
+
+.cart.open {
+  right: 0;
+}
+
+.cart h2 {
+  margin-top: 0;
+}
+
+.cart-item {
+  margin-bottom: 10px;
+}
+
+.checkout {
+  margin-top: 20px;
+}
+
+.toggle-cart{
+    width: 50px;
+    justify-content: end;
+}
+
+.initContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    button{
+        height: 50px;
+    }
+}
+
+
